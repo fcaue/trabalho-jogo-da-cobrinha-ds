@@ -1,0 +1,282 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #07130d, #102b1b, #06100a);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ==============================
+   CONTAINER PRINCIPAL
+============================== */
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    background: rgba(15, 35, 23, 0.95);
+    border: 2px solid #39ff75;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 0 30px rgba(57, 255, 117, 0.2);
+}
+
+/* ==============================
+   CABEÇALHO
+============================== */
+
+.header {
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 38px;
+    color: #39ff75;
+    text-shadow: 0 0 15px rgba(57, 255, 117, 0.6);
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #b7d9c2;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ==============================
+   PLACAR
+============================== */
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.score {
+    background: #142e1e;
+    border: 1px solid #39ff75;
+    border-radius: 12px;
+    padding: 15px 30px;
+    min-width: 130px;
+}
+
+.score h2 {
+    color: #b7d9c2;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.score span {
+    color: #39ff75;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* ==============================
+   TELAS DO JOGO
+============================== */
+
+.game-screen {
+    background: #142e1e;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #286d40;
+}
+
+.game-screen h2 {
+    color: #39ff75;
+    margin-bottom: 12px;
+}
+
+.game-screen p {
+    color: #c6ddce;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#final-score {
+    display: block;
+    color: #39ff75;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* ==============================
+   BOTÕES
+============================== */
+
+button {
+    background: #39ff75;
+    color: #07130d;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #19d956;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(57, 255, 117, 0.5);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* ==============================
+   ÁREA DO JOGO
+============================== */
+
+.game-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    background: #09180f;
+    border: 3px solid #39ff75;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(57, 255, 117, 0.2);
+}
+
+/* ==============================
+   CONTROLES PARA CELULAR
+============================== */
+
+.mobile-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.horizontal-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.mobile-controls button {
+    width: 60px;
+    height: 55px;
+    padding: 5px;
+    font-size: 22px;
+}
+
+/* ==============================
+   INSTRUÇÕES
+============================== */
+
+.instructions {
+    background: #142e1e;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+    margin-top: 25px;
+    border: 1px solid #286d40;
+}
+
+.instructions h2 {
+    color: #39ff75;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.instructions ul {
+    padding-left: 22px;
+}
+
+.instructions li {
+    color: #c6ddce;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+footer {
+    margin-top: 25px;
+    color: #779b82;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 18px 12px;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .header p {
+        font-size: 12px;
+    }
+
+    .score-board {
+        gap: 10px;
+    }
+
+    .score {
+        min-width: 0;
+        flex: 1;
+        padding: 12px;
+    }
+
+    .score span {
+        font-size: 25px;
+    }
+
+    .game-screen {
+        padding: 18px 12px;
+    }
+
+    .instructions {
+        padding: 15px;
+    }
+}
