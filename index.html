@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Challenge 🐍</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Cabeçalho -->
+        <header class="header">
+            <h1>🐍 Snake Challenge</h1>
+            <p>Coma as maçãs, cresça e conquiste o maior recorde!</p>
+        </header>
+
+        <!-- Painel de pontuação -->
+        <section class="score-board">
+
+            <div class="score">
+                <h2>Pontuação</h2>
+                <span id="score">0</span>
+            </div>
+
+            <div class="score">
+                <h2>Recorde</h2>
+                <span id="record">0</span>
+            </div>
+
+        </section>
+
+        <!-- Tela inicial -->
+        <section id="start-screen" class="game-screen">
+
+            <h2>Prepare-se para jogar!</h2>
+
+            <p>
+                Controle a cobrinha, coma as maçãs e evite
+                bater nas paredes ou no próprio corpo.
+            </p>
+
+            <button id="start-btn">▶ Começar jogo</button>
+
+        </section>
+
+        <!-- Área do jogo -->
+        <section class="game-area">
+
+            <canvas
+                id="game"
+                width="400"
+                height="400">
+            </canvas>
+
+        </section>
+
+        <!-- Tela de fim de jogo -->
+        <section id="game-over" class="game-screen" hidden>
+
+            <h2>💀 Fim de jogo!</h2>
+
+            <p>Sua pontuação foi:</p>
+
+            <span id="final-score">0</span>
+
+            <button id="restart-btn">🔄 Jogar novamente</button>
+
+        </section>
+
+        <!-- Controles para celular -->
+        <section class="mobile-controls">
+
+            <button data-direction="up">⬆️</button>
+
+            <div class="horizontal-controls">
+                <button data-direction="left">⬅️</button>
+                <button data-direction="down">⬇️</button>
+                <button data-direction="right">➡️</button>
+            </div>
+
+        </section>
+
+        <!-- Instruções -->
+        <section class="instructions">
+
+            <h2>📖 Como jogar?</h2>
+
+            <ul>
+                <li>Use as setas do teclado para movimentar a cobrinha.</li>
+                <li>Coma as maçãs para ganhar pontos.</li>
+                <li>A cada maçã, sua cobrinha aumenta de tamanho.</li>
+                <li>Não bata nas paredes nem no próprio corpo!</li>
+                <li>Tente conseguir a maior pontuação possível.</li>
+            </ul>
+
+        </section>
+
+        <footer>
+            <p>Desenvolvido com HTML, CSS e JavaScript 💚</p>
+            <p>Projeto escolar - 1º ano</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
